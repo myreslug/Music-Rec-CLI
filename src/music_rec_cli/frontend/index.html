@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Music Flow by Myreslug</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>AI <span class="accent">Music</span> Flow by <span class="accent">Myreslug</span></h1>
+</header>
+
+<!-- Экран выбора -->
+<div class="selection-screen" id="selection-screen">
+    <input type="text" class="search-box" id="search-input" placeholder="Поиск трека или жанра...">
+    <div class="track-grid" id="track-grid"></div>
+</div>
+
+<!-- Экран плеера -->
+<div class="player-view" id="player-view">
+    <div class="player-container">
+        <div class="visualizer" id="visualizer"></div>
+        <div class="track-info">
+            <h2 id="current-title">Выберите трек</h2>
+            <div class="track-meta">
+                <span id="current-genre">Жанр: -</span>
+                <span class="mood-badge">Val: <span id="current-val">-</span></span>
+                <span class="mood-badge">Aro: <span id="current-aro">-</span></span>
+            </div>
+        </div>
+        <audio id="audio-player" controls></audio>
+    </div>
+
+    <div class="scroll-container" id="scroll-wrapper">
+        <div class="rec-list" id="recommendations"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
